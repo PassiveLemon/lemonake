@@ -18,25 +18,17 @@
     };
     date = "2026-11-07";
   };
-  gdlauncher = {
-    pname = "gdlauncher";
-    version = "2.0.40";
-    src = fetchurl {
-      url = "https://cdn-raw.gdl.gg/launcher/GDLauncher__2.0.40__linux__x64.AppImage";
-      sha256 = "sha256-3XwB8zPOX83zxpPiRtLoKb+CBJF6ax7y3WfQyEXbAzY=";
-    };
-  };
   lite-xl-git = {
     pname = "lite-xl-git";
-    version = "27093a73dcc9382c866a6b1b1ead77fb20ff980a";
+    version = "c6f1c632a9c2fd08726f4b2a45e62e356880fd50";
     src = fetchFromGitHub {
       owner = "lite-xl";
       repo = "lite-xl";
-      rev = "27093a73dcc9382c866a6b1b1ead77fb20ff980a";
+      rev = "c6f1c632a9c2fd08726f4b2a45e62e356880fd50";
       fetchSubmodules = false;
-      sha256 = "sha256-fz5OzYgNXCbOMXVEpG/fKRydp6oNvZQPkIKwfTv7Pus=";
+      sha256 = "sha256-rWb4ut9k9Oz9M+E9tk1nKGWOZjq9KRTTpt1zDp+Zaww=";
     };
-    date = "2026-11-27";
+    date = "2026-11-29";
   };
   lua-pam-git = {
     pname = "lua-pam-git";
@@ -61,20 +53,6 @@
       sha256 = "sha256-xU/doKVtXkeEFjufUZsnO+npA9AsBdnlG34+Hg2IFc4=";
     };
   };
-  opencomposite-git = {
-    pname = "opencomposite-git";
-    version = "cff07db75c4823afe93ed7027b03d5f7bc86f164";
-    src = fetchgit {
-      url = "https://gitlab.com/znixian/OpenOVR.git";
-      rev = "cff07db75c4823afe93ed7027b03d5f7bc86f164";
-      fetchSubmodules = true;
-      deepClone = false;
-      leaveDotGit = false;
-      sparseCheckout = [ ];
-      sha256 = "sha256-nie+8g/P9aZYimuLJxrzN+frfA772VyPDf2ThyguqBM=";
-    };
-    date = "2025-07-21";
-  };
   outsource = {
     pname = "outsource";
     version = "0.3.3";
@@ -84,48 +62,6 @@
       rev = "0.3.3";
       fetchSubmodules = false;
       sha256 = "sha256-uo74363jZnm2YwfBJCkggF1ErSdHzZCBMwyXrNO0XTA=";
-    };
-  };
-  picom = {
-    pname = "picom";
-    version = "v13";
-    src = fetchFromGitHub {
-      owner = "yshui";
-      repo = "picom";
-      rev = "v13";
-      fetchSubmodules = false;
-      sha256 = "sha256-g+ercK7yTtTgnPRLgIcQeDbKOmZDkfq3oflN6AyoAXU=";
-    };
-  };
-  picom-git = {
-    pname = "picom-git";
-    version = "244c795714107402bdc5b95ce82254674c292841";
-    src = fetchFromGitHub {
-      owner = "yshui";
-      repo = "picom";
-      rev = "244c795714107402bdc5b95ce82254674c292841";
-      fetchSubmodules = false;
-      sha256 = "sha256-VZ2J4Z5clYrWGFlvrZCOgiOKeSzaxGWh3tJMtSpY2Zw=";
-    };
-    date = "2026-10-27";
-  };
-  picom-tag = {
-    pname = "picom-tag";
-    version = "v13";
-    src = fetchFromGitHub {
-      owner = "yshui";
-      repo = "picom";
-      rev = "v13";
-      fetchSubmodules = false;
-      sha256 = "sha256-g+ercK7yTtTgnPRLgIcQeDbKOmZDkfq3oflN6AyoAXU=";
-    };
-  };
-  proton-ge-rtsp = {
-    pname = "proton-ge-rtsp";
-    version = "proton-rtsp-11.0-20260609-4";
-    src = fetchTarball {
-      url = "https://github.com/SpookySkeletons/proton-ge-rtsp/releases/download/proton-rtsp-11.0-20260609-4/proton-rtsp-11.0-20260609-4.tar.gz";
-      sha256 = "sha256-ENLAPkz6PhqBpGibwjnWJE8NEnUnmoM81IuPQB9Ufoc=";
     };
   };
   somewm = {
@@ -175,58 +111,6 @@
     };
     date = "2026-01-11";
   };
-  vapor-git = {
-    pname = "vapor-git";
-    version = "39b86da49cf10582949475e1c6841df4b8ed1d04";
-    src = fetchFromGitHub {
-      owner = "micheal65536";
-      repo = "VapoR";
-      rev = "39b86da49cf10582949475e1c6841df4b8ed1d04";
-      fetchSubmodules = false;
-      sha256 = "sha256-6BtJJEQZzVmbpPptGghKnMNMG9Vmk8hpbvIAIlMGjN8=";
-    };
-    date = "2026-10-24";
-  };
-  wayvr = {
-    pname = "wayvr";
-    version = "v26.8.0";
-    src = fetchFromGitHub {
-      owner = "wlx-team";
-      repo = "wayvr";
-      rev = "v26.8.0";
-      fetchSubmodules = false;
-      sha256 = "sha256-0llU19bFJJ4yJvA6eGzOzyW8TnnurTS9js3/r+UAVCQ=";
-    };
-    cargoLock."Cargo.lock" = {
-      lockFile = ./. + "/sha256-0llU19bFJJ4yJvA6eGzOzyW8TnnurTS9js3_r+UAVCQ=/Cargo.lock";
-      outputHashes = {
-        "ovr_overlay-0.0.0" = "sha256-hJlMb6hTVxUuZZIDbIXqdOoWWXA56TrUaGQ7LnCKxG4=";
-        "vulkano-0.35.2" = "sha256-KsL9NpPtR3iGL4T5TbYeVAeH9RjiKTBtKyn3p1ONwAI=";
-        "libmonado-1.6.0" = "sha256-s0f8CN8eEBOIucbZ8DVY3j9adCC+G6C472JWU7fNor4=";
-      };
-    };
-  };
-  wayvr-git = {
-    pname = "wayvr-git";
-    version = "b56b4f203f2f8a7a34614ccc09d6b94021ea03fc";
-    src = fetchFromGitHub {
-      owner = "wlx-team";
-      repo = "wayvr";
-      rev = "b56b4f203f2f8a7a34614ccc09d6b94021ea03fc";
-      fetchSubmodules = false;
-      sha256 = "sha256-nWk1glDuqFrT5ZJ7qoz1pjy2WhmzZvJUIKrOP8xxQPs=";
-    };
-    cargoLock."Cargo.lock" = {
-      lockFile = ./. + "/sha256-nWk1glDuqFrT5ZJ7qoz1pjy2WhmzZvJUIKrOP8xxQPs=/Cargo.lock";
-      outputHashes = {
-        "ovr_overlay-0.0.0" = "sha256-rIAUlsSGHnpuVvGoUwsV+kD63ki3cJinqgntqurgqvs=";
-        "smithay-0.7.0" = "sha256-cxSemsoLLg5i7ZLELph4pvUckEpO2osaqnzf0oeKCiI=";
-        "rxscreen-0.1.7" = "sha256-SgPz+dQCo2Pz5sJ4AtHFdBnBUhx3k8aJADHA2rjkc2k=";
-        "libmonado-1.6.0" = "sha256-s0f8CN8eEBOIucbZ8DVY3j9adCC+G6C472JWU7fNor4=";
-      };
-    };
-    date = "2026-11-26";
-  };
   webfisher = {
     pname = "webfisher";
     version = "1.3.2";
@@ -237,89 +121,5 @@
       fetchSubmodules = false;
       sha256 = "sha256-lWkrRm0eqcjsezJSTrcNrV6CL0qoGBadLXGD97NB2pg=";
     };
-  };
-  wivrn = {
-    pname = "wivrn";
-    version = "v26.11";
-    src = fetchFromGitHub {
-      owner = "WiVRn";
-      repo = "WiVRn";
-      rev = "v26.11";
-      fetchSubmodules = false;
-      sha256 = "sha256-eJZPjkQE+8+4pgpxsih61uTZ0IhVb+BGtPw8deR2C/I=";
-    };
-  };
-  wivrn-git = {
-    pname = "wivrn-git";
-    version = "b0c05813fec30edaca338ece79ab9910999dff87";
-    src = fetchFromGitHub {
-      owner = "WiVRn";
-      repo = "WiVRn";
-      rev = "b0c05813fec30edaca338ece79ab9910999dff87";
-      fetchSubmodules = false;
-      sha256 = "sha256-eJZPjkQE+8+4pgpxsih61uTZ0IhVb+BGtPw8deR2C/I=";
-    };
-    date = "2026-11-28";
-  };
-  wivrn-git-monado = {
-    pname = "wivrn-git-monado";
-    version = "8b259763fdd23c46592fd4cdd30b4eea997d4b70";
-    src = fetchgit {
-      url = "https://gitlab.freedesktop.org/monado/monado.git";
-      rev = "8b259763fdd23c46592fd4cdd30b4eea997d4b70";
-      fetchSubmodules = false;
-      deepClone = false;
-      leaveDotGit = false;
-      sparseCheckout = [ ];
-      sha256 = "sha256-yGkuD2jAG/ACSGkH1Cz8o23wHLtEqtNCUe2kS5OyC68=";
-    };
-  };
-  wivrn-monado = {
-    pname = "wivrn-monado";
-    version = "8b259763fdd23c46592fd4cdd30b4eea997d4b70";
-    src = fetchgit {
-      url = "https://gitlab.freedesktop.org/monado/monado.git";
-      rev = "8b259763fdd23c46592fd4cdd30b4eea997d4b70";
-      fetchSubmodules = false;
-      deepClone = false;
-      leaveDotGit = false;
-      sparseCheckout = [ ];
-      sha256 = "sha256-yGkuD2jAG/ACSGkH1Cz8o23wHLtEqtNCUe2kS5OyC68=";
-    };
-  };
-  xrizer = {
-    pname = "xrizer";
-    version = "v0.6";
-    src = fetchFromGitHub {
-      owner = "Supreeeme";
-      repo = "xrizer";
-      rev = "v0.6";
-      fetchSubmodules = false;
-      sha256 = "sha256-o8iZfY2WbaWS6c+RHvhbTePzZZAn0N1Iq39scp4AtRQ=";
-    };
-    cargoLock."Cargo.lock" = {
-      lockFile = ./. + "/sha256-o8iZfY2WbaWS6c+RHvhbTePzZZAn0N1Iq39scp4AtRQ=/Cargo.lock";
-      outputHashes = {
-        
-      };
-    };
-  };
-  xrizer-git = {
-    pname = "xrizer-git";
-    version = "a6c27cc4dc614f9d60c0745f47fa4ead4cf2f64b";
-    src = fetchFromGitHub {
-      owner = "Supreeeme";
-      repo = "xrizer";
-      rev = "a6c27cc4dc614f9d60c0745f47fa4ead4cf2f64b";
-      fetchSubmodules = false;
-      sha256 = "sha256-D5zhaieQ0xfNEY5nkV/dFVKboyGY6GOnNgiuCDYMlFI=";
-    };
-    cargoLock."Cargo.lock" = {
-      lockFile = ./. + "/sha256-D5zhaieQ0xfNEY5nkV_dFVKboyGY6GOnNgiuCDYMlFI=/Cargo.lock";
-      outputHashes = {
-        
-      };
-    };
-    date = "2026-11-05";
   };
 }

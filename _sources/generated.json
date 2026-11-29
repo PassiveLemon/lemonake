@@ -20,24 +20,9 @@
         },
         "version": "1a5163ebd2b0c92f0dd19ab9e02762b05f629a80"
     },
-    "gdlauncher": {
-        "cargoLock": null,
-        "date": null,
-        "extract": null,
-        "name": "gdlauncher",
-        "passthru": null,
-        "pinned": false,
-        "src": {
-            "name": null,
-            "sha256": "sha256-3XwB8zPOX83zxpPiRtLoKb+CBJF6ax7y3WfQyEXbAzY=",
-            "type": "url",
-            "url": "https://cdn-raw.gdl.gg/launcher/GDLauncher__2.0.40__linux__x64.AppImage"
-        },
-        "version": "2.0.40"
-    },
     "lite-xl-git": {
         "cargoLock": null,
-        "date": "2026-11-27",
+        "date": "2026-11-29",
         "extract": null,
         "name": "lite-xl-git",
         "passthru": null,
@@ -49,12 +34,12 @@
             "name": null,
             "owner": "lite-xl",
             "repo": "lite-xl",
-            "rev": "27093a73dcc9382c866a6b1b1ead77fb20ff980a",
-            "sha256": "sha256-fz5OzYgNXCbOMXVEpG/fKRydp6oNvZQPkIKwfTv7Pus=",
+            "rev": "c6f1c632a9c2fd08726f4b2a45e62e356880fd50",
+            "sha256": "sha256-rWb4ut9k9Oz9M+E9tk1nKGWOZjq9KRTTpt1zDp+Zaww=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "27093a73dcc9382c866a6b1b1ead77fb20ff980a"
+        "version": "c6f1c632a9c2fd08726f4b2a45e62e356880fd50"
     },
     "lua-pam-git": {
         "cargoLock": null,
@@ -98,26 +83,6 @@
         },
         "version": "0.5.0"
     },
-    "opencomposite-git": {
-        "cargoLock": null,
-        "date": "2025-07-21",
-        "extract": null,
-        "name": "opencomposite-git",
-        "passthru": null,
-        "pinned": false,
-        "src": {
-            "deepClone": false,
-            "fetchSubmodules": true,
-            "leaveDotGit": false,
-            "name": null,
-            "rev": "cff07db75c4823afe93ed7027b03d5f7bc86f164",
-            "sha256": "sha256-nie+8g/P9aZYimuLJxrzN+frfA772VyPDf2ThyguqBM=",
-            "sparseCheckout": [],
-            "type": "git",
-            "url": "https://gitlab.com/znixian/OpenOVR.git"
-        },
-        "version": "cff07db75c4823afe93ed7027b03d5f7bc86f164"
-    },
     "outsource": {
         "cargoLock": null,
         "date": null,
@@ -138,83 +103,6 @@
             "type": "github"
         },
         "version": "0.3.3"
-    },
-    "picom": {
-        "cargoLock": null,
-        "date": null,
-        "extract": null,
-        "name": "picom",
-        "passthru": null,
-        "pinned": false,
-        "src": {
-            "deepClone": false,
-            "fetchSubmodules": false,
-            "leaveDotGit": false,
-            "name": null,
-            "owner": "yshui",
-            "repo": "picom",
-            "rev": "v13",
-            "sha256": "sha256-g+ercK7yTtTgnPRLgIcQeDbKOmZDkfq3oflN6AyoAXU=",
-            "sparseCheckout": [],
-            "type": "github"
-        },
-        "version": "v13"
-    },
-    "picom-git": {
-        "cargoLock": null,
-        "date": "2026-10-27",
-        "extract": null,
-        "name": "picom-git",
-        "passthru": null,
-        "pinned": false,
-        "src": {
-            "deepClone": false,
-            "fetchSubmodules": false,
-            "leaveDotGit": false,
-            "name": null,
-            "owner": "yshui",
-            "repo": "picom",
-            "rev": "244c795714107402bdc5b95ce82254674c292841",
-            "sha256": "sha256-VZ2J4Z5clYrWGFlvrZCOgiOKeSzaxGWh3tJMtSpY2Zw=",
-            "sparseCheckout": [],
-            "type": "github"
-        },
-        "version": "244c795714107402bdc5b95ce82254674c292841"
-    },
-    "picom-tag": {
-        "cargoLock": null,
-        "date": null,
-        "extract": null,
-        "name": "picom-tag",
-        "passthru": null,
-        "pinned": false,
-        "src": {
-            "deepClone": false,
-            "fetchSubmodules": false,
-            "leaveDotGit": false,
-            "name": null,
-            "owner": "yshui",
-            "repo": "picom",
-            "rev": "v13",
-            "sha256": "sha256-g+ercK7yTtTgnPRLgIcQeDbKOmZDkfq3oflN6AyoAXU=",
-            "sparseCheckout": [],
-            "type": "github"
-        },
-        "version": "v13"
-    },
-    "proton-ge-rtsp": {
-        "cargoLock": null,
-        "date": null,
-        "extract": null,
-        "name": "proton-ge-rtsp",
-        "passthru": null,
-        "pinned": false,
-        "src": {
-            "sha256": "sha256-ENLAPkz6PhqBpGibwjnWJE8NEnUnmoM81IuPQB9Ufoc=",
-            "type": "tarball",
-            "url": "https://github.com/SpookySkeletons/proton-ge-rtsp/releases/download/proton-rtsp-11.0-20260609-4/proton-rtsp-11.0-20260609-4.tar.gz"
-        },
-        "version": "proton-rtsp-11.0-20260609-4"
     },
     "somewm": {
         "cargoLock": null,
@@ -300,88 +188,6 @@
         },
         "version": "d971022b3efb113bb933f71e6b86bd657c320dc1"
     },
-    "vapor-git": {
-        "cargoLock": null,
-        "date": "2026-10-24",
-        "extract": null,
-        "name": "vapor-git",
-        "passthru": null,
-        "pinned": false,
-        "src": {
-            "deepClone": false,
-            "fetchSubmodules": false,
-            "leaveDotGit": false,
-            "name": null,
-            "owner": "micheal65536",
-            "repo": "VapoR",
-            "rev": "39b86da49cf10582949475e1c6841df4b8ed1d04",
-            "sha256": "sha256-6BtJJEQZzVmbpPptGghKnMNMG9Vmk8hpbvIAIlMGjN8=",
-            "sparseCheckout": [],
-            "type": "github"
-        },
-        "version": "39b86da49cf10582949475e1c6841df4b8ed1d04"
-    },
-    "wayvr": {
-        "cargoLock": {
-            "Cargo.lock": [
-                "sha256-0llU19bFJJ4yJvA6eGzOzyW8TnnurTS9js3_r+UAVCQ=/Cargo.lock",
-                {
-                    "libmonado-1.6.0": "sha256-s0f8CN8eEBOIucbZ8DVY3j9adCC+G6C472JWU7fNor4=",
-                    "ovr_overlay-0.0.0": "sha256-hJlMb6hTVxUuZZIDbIXqdOoWWXA56TrUaGQ7LnCKxG4=",
-                    "vulkano-0.35.2": "sha256-KsL9NpPtR3iGL4T5TbYeVAeH9RjiKTBtKyn3p1ONwAI="
-                }
-            ]
-        },
-        "date": null,
-        "extract": null,
-        "name": "wayvr",
-        "passthru": null,
-        "pinned": false,
-        "src": {
-            "deepClone": false,
-            "fetchSubmodules": false,
-            "leaveDotGit": false,
-            "name": null,
-            "owner": "wlx-team",
-            "repo": "wayvr",
-            "rev": "v26.8.0",
-            "sha256": "sha256-0llU19bFJJ4yJvA6eGzOzyW8TnnurTS9js3/r+UAVCQ=",
-            "sparseCheckout": [],
-            "type": "github"
-        },
-        "version": "v26.8.0"
-    },
-    "wayvr-git": {
-        "cargoLock": {
-            "Cargo.lock": [
-                "sha256-nWk1glDuqFrT5ZJ7qoz1pjy2WhmzZvJUIKrOP8xxQPs=/Cargo.lock",
-                {
-                    "libmonado-1.6.0": "sha256-s0f8CN8eEBOIucbZ8DVY3j9adCC+G6C472JWU7fNor4=",
-                    "ovr_overlay-0.0.0": "sha256-rIAUlsSGHnpuVvGoUwsV+kD63ki3cJinqgntqurgqvs=",
-                    "rxscreen-0.1.7": "sha256-SgPz+dQCo2Pz5sJ4AtHFdBnBUhx3k8aJADHA2rjkc2k=",
-                    "smithay-0.7.0": "sha256-cxSemsoLLg5i7ZLELph4pvUckEpO2osaqnzf0oeKCiI="
-                }
-            ]
-        },
-        "date": "2026-11-26",
-        "extract": null,
-        "name": "wayvr-git",
-        "passthru": null,
-        "pinned": false,
-        "src": {
-            "deepClone": false,
-            "fetchSubmodules": false,
-            "leaveDotGit": false,
-            "name": null,
-            "owner": "wlx-team",
-            "repo": "wayvr",
-            "rev": "b56b4f203f2f8a7a34614ccc09d6b94021ea03fc",
-            "sha256": "sha256-nWk1glDuqFrT5ZJ7qoz1pjy2WhmzZvJUIKrOP8xxQPs=",
-            "sparseCheckout": [],
-            "type": "github"
-        },
-        "version": "b56b4f203f2f8a7a34614ccc09d6b94021ea03fc"
-    },
     "webfisher": {
         "cargoLock": null,
         "date": null,
@@ -402,139 +208,5 @@
             "type": "github"
         },
         "version": "1.3.2"
-    },
-    "wivrn": {
-        "cargoLock": null,
-        "date": null,
-        "extract": null,
-        "name": "wivrn",
-        "passthru": null,
-        "pinned": false,
-        "src": {
-            "deepClone": false,
-            "fetchSubmodules": false,
-            "leaveDotGit": false,
-            "name": null,
-            "owner": "WiVRn",
-            "repo": "WiVRn",
-            "rev": "v26.11",
-            "sha256": "sha256-eJZPjkQE+8+4pgpxsih61uTZ0IhVb+BGtPw8deR2C/I=",
-            "sparseCheckout": [],
-            "type": "github"
-        },
-        "version": "v26.11"
-    },
-    "wivrn-git": {
-        "cargoLock": null,
-        "date": "2026-11-28",
-        "extract": null,
-        "name": "wivrn-git",
-        "passthru": null,
-        "pinned": false,
-        "src": {
-            "deepClone": false,
-            "fetchSubmodules": false,
-            "leaveDotGit": false,
-            "name": null,
-            "owner": "WiVRn",
-            "repo": "WiVRn",
-            "rev": "b0c05813fec30edaca338ece79ab9910999dff87",
-            "sha256": "sha256-eJZPjkQE+8+4pgpxsih61uTZ0IhVb+BGtPw8deR2C/I=",
-            "sparseCheckout": [],
-            "type": "github"
-        },
-        "version": "b0c05813fec30edaca338ece79ab9910999dff87"
-    },
-    "wivrn-git-monado": {
-        "cargoLock": null,
-        "date": null,
-        "extract": null,
-        "name": "wivrn-git-monado",
-        "passthru": null,
-        "pinned": false,
-        "src": {
-            "deepClone": false,
-            "fetchSubmodules": false,
-            "leaveDotGit": false,
-            "name": null,
-            "rev": "8b259763fdd23c46592fd4cdd30b4eea997d4b70",
-            "sha256": "sha256-yGkuD2jAG/ACSGkH1Cz8o23wHLtEqtNCUe2kS5OyC68=",
-            "sparseCheckout": [],
-            "type": "git",
-            "url": "https://gitlab.freedesktop.org/monado/monado.git"
-        },
-        "version": "8b259763fdd23c46592fd4cdd30b4eea997d4b70"
-    },
-    "wivrn-monado": {
-        "cargoLock": null,
-        "date": null,
-        "extract": null,
-        "name": "wivrn-monado",
-        "passthru": null,
-        "pinned": false,
-        "src": {
-            "deepClone": false,
-            "fetchSubmodules": false,
-            "leaveDotGit": false,
-            "name": null,
-            "rev": "8b259763fdd23c46592fd4cdd30b4eea997d4b70",
-            "sha256": "sha256-yGkuD2jAG/ACSGkH1Cz8o23wHLtEqtNCUe2kS5OyC68=",
-            "sparseCheckout": [],
-            "type": "git",
-            "url": "https://gitlab.freedesktop.org/monado/monado.git"
-        },
-        "version": "8b259763fdd23c46592fd4cdd30b4eea997d4b70"
-    },
-    "xrizer": {
-        "cargoLock": {
-            "Cargo.lock": [
-                "sha256-o8iZfY2WbaWS6c+RHvhbTePzZZAn0N1Iq39scp4AtRQ=/Cargo.lock",
-                {}
-            ]
-        },
-        "date": null,
-        "extract": null,
-        "name": "xrizer",
-        "passthru": null,
-        "pinned": false,
-        "src": {
-            "deepClone": false,
-            "fetchSubmodules": false,
-            "leaveDotGit": false,
-            "name": null,
-            "owner": "Supreeeme",
-            "repo": "xrizer",
-            "rev": "v0.6",
-            "sha256": "sha256-o8iZfY2WbaWS6c+RHvhbTePzZZAn0N1Iq39scp4AtRQ=",
-            "sparseCheckout": [],
-            "type": "github"
-        },
-        "version": "v0.6"
-    },
-    "xrizer-git": {
-        "cargoLock": {
-            "Cargo.lock": [
-                "sha256-D5zhaieQ0xfNEY5nkV_dFVKboyGY6GOnNgiuCDYMlFI=/Cargo.lock",
-                {}
-            ]
-        },
-        "date": "2026-11-05",
-        "extract": null,
-        "name": "xrizer-git",
-        "passthru": null,
-        "pinned": false,
-        "src": {
-            "deepClone": false,
-            "fetchSubmodules": false,
-            "leaveDotGit": false,
-            "name": null,
-            "owner": "Supreeeme",
-            "repo": "xrizer",
-            "rev": "a6c27cc4dc614f9d60c0745f47fa4ead4cf2f64b",
-            "sha256": "sha256-D5zhaieQ0xfNEY5nkV/dFVKboyGY6GOnNgiuCDYMlFI=",
-            "sparseCheckout": [],
-            "type": "github"
-        },
-        "version": "a6c27cc4dc614f9d60c0745f47fa4ead4cf2f64b"
     }
 }
