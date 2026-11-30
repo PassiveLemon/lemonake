@@ -22,7 +22,7 @@
     },
     "lite-xl-git": {
         "cargoLock": null,
-        "date": "2026-11-29",
+        "date": "2026-11-30",
         "extract": null,
         "name": "lite-xl-git",
         "passthru": null,
@@ -34,12 +34,12 @@
             "name": null,
             "owner": "lite-xl",
             "repo": "lite-xl",
-            "rev": "c6f1c632a9c2fd08726f4b2a45e62e356880fd50",
-            "sha256": "sha256-rWb4ut9k9Oz9M+E9tk1nKGWOZjq9KRTTpt1zDp+Zaww=",
+            "rev": "fb7c6bd10360c98d135b8b434ba74164419f1e08",
+            "sha256": "sha256-QnYvBOpljmuzi8aFxAfnzHQ4xPo8S4sjFsiNzg0ruwU=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "c6f1c632a9c2fd08726f4b2a45e62e356880fd50"
+        "version": "fb7c6bd10360c98d135b8b434ba74164419f1e08"
     },
     "lua-pam-git": {
         "cargoLock": null,
