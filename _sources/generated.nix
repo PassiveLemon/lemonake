@@ -20,15 +20,15 @@
   };
   lite-xl-git = {
     pname = "lite-xl-git";
-    version = "fb7c6bd10360c98d135b8b434ba74164419f1e08";
+    version = "d7038464aa0d6f9df525f3165c6e3f670d5ad5a4";
     src = fetchFromGitHub {
       owner = "lite-xl";
       repo = "lite-xl";
-      rev = "fb7c6bd10360c98d135b8b434ba74164419f1e08";
+      rev = "d7038464aa0d6f9df525f3165c6e3f670d5ad5a4";
       fetchSubmodules = false;
-      sha256 = "sha256-QnYvBOpljmuzi8aFxAfnzHQ4xPo8S4sjFsiNzg0ruwU=";
+      sha256 = "sha256-CI5iUs+AWwxDkKlUG5clHzUJsAzTQCkUXW0tY5rGqSc=";
     };
-    date = "2026-11-30";
+    date = "2026-12-05";
   };
   lua-pam-git = {
     pname = "lua-pam-git";
