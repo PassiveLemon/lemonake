@@ -8,15 +8,15 @@
 {
   awesome-git = {
     pname = "awesome-git";
-    version = "1a5163ebd2b0c92f0dd19ab9e02762b05f629a80";
+    version = "e63e0dedf65a8db77fbc07d0ad952f770f04b719";
     src = fetchFromGitHub {
       owner = "awesomeWM";
       repo = "awesome";
-      rev = "1a5163ebd2b0c92f0dd19ab9e02762b05f629a80";
+      rev = "e63e0dedf65a8db77fbc07d0ad952f770f04b719";
       fetchSubmodules = false;
-      sha256 = "sha256-z9DQktTu7OuyGKZsJ+PKNtSlCjhwHEoQOQkiOF65PwY=";
+      sha256 = "sha256-XpReydbrpUikA469tEKZyklI2/jTUitbeTSs+CIEdlU=";
     };
-    date = "2026-11-07";
+    date = "2026-12-06";
   };
   lite-xl-git = {
     pname = "lite-xl-git";

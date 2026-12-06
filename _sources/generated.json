@@ -1,7 +1,7 @@
 {
     "awesome-git": {
         "cargoLock": null,
-        "date": "2026-11-07",
+        "date": "2026-12-06",
         "extract": null,
         "name": "awesome-git",
         "passthru": null,
@@ -13,12 +13,12 @@
             "name": null,
             "owner": "awesomeWM",
             "repo": "awesome",
-            "rev": "1a5163ebd2b0c92f0dd19ab9e02762b05f629a80",
-            "sha256": "sha256-z9DQktTu7OuyGKZsJ+PKNtSlCjhwHEoQOQkiOF65PwY=",
+            "rev": "e63e0dedf65a8db77fbc07d0ad952f770f04b719",
+            "sha256": "sha256-XpReydbrpUikA469tEKZyklI2/jTUitbeTSs+CIEdlU=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "1a5163ebd2b0c92f0dd19ab9e02762b05f629a80"
+        "version": "e63e0dedf65a8db77fbc07d0ad952f770f04b719"
     },
     "lite-xl-git": {
         "cargoLock": null,
