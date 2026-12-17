@@ -77,15 +77,15 @@
   };
   somewm-git = {
     pname = "somewm-git";
-    version = "37b71ccc1f88145186eab9bd551a1597b4b585be";
+    version = "97e95b97d91413d5f10a8502131a7216109127cf";
     src = fetchFromGitHub {
       owner = "trip-zip";
       repo = "somewm";
-      rev = "37b71ccc1f88145186eab9bd551a1597b4b585be";
+      rev = "97e95b97d91413d5f10a8502131a7216109127cf";
       fetchSubmodules = false;
-      sha256 = "sha256-LM0iawPYxvoY3DxWBWZe7zloIvUkS5248EZaD2aDKSA=";
+      sha256 = "sha256-3RaGj/tvJ6ZqE7CWguso7SyzLXWpiOYHfqbnekFEHXU=";
     };
-    date = "2026-12-14";
+    date = "2026-12-16";
   };
   tilibs-git = {
     pname = "tilibs-git";
