@@ -127,7 +127,7 @@
     },
     "somewm-git": {
         "cargoLock": null,
-        "date": "2026-12-16",
+        "date": "2026-12-17",
         "extract": null,
         "name": "somewm-git",
         "passthru": null,
@@ -139,12 +139,12 @@
             "name": null,
             "owner": "trip-zip",
             "repo": "somewm",
-            "rev": "97e95b97d91413d5f10a8502131a7216109127cf",
-            "sha256": "sha256-3RaGj/tvJ6ZqE7CWguso7SyzLXWpiOYHfqbnekFEHXU=",
+            "rev": "9a0bc9438e69eb40ff9ea4e770fede6c19935cb8",
+            "sha256": "sha256-fmuY3qLkj6KkSz6RLvk210St6MB3lqkuyJLQxXcnxXM=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "97e95b97d91413d5f10a8502131a7216109127cf"
+        "version": "9a0bc9438e69eb40ff9ea4e770fede6c19935cb8"
     },
     "tilibs-git": {
         "cargoLock": null,
