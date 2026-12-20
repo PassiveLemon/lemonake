@@ -1,7 +1,7 @@
 {
     "awesome-git": {
         "cargoLock": null,
-        "date": "2026-12-06",
+        "date": "2026-12-20",
         "extract": null,
         "name": "awesome-git",
         "passthru": null,
@@ -13,16 +13,16 @@
             "name": null,
             "owner": "awesomeWM",
             "repo": "awesome",
-            "rev": "e63e0dedf65a8db77fbc07d0ad952f770f04b719",
-            "sha256": "sha256-XpReydbrpUikA469tEKZyklI2/jTUitbeTSs+CIEdlU=",
+            "rev": "c1d1f33f6472eded7afff26ee767ddd934411d1c",
+            "sha256": "sha256-bZlWwAeqtkM+XO1w9GQSWVILX6E2yXWiqQaMh/yZwcU=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "e63e0dedf65a8db77fbc07d0ad952f770f04b719"
+        "version": "c1d1f33f6472eded7afff26ee767ddd934411d1c"
     },
     "lite-xl-git": {
         "cargoLock": null,
-        "date": "2026-12-19",
+        "date": "2026-12-20",
         "extract": null,
         "name": "lite-xl-git",
         "passthru": null,
@@ -34,12 +34,12 @@
             "name": null,
             "owner": "lite-xl",
             "repo": "lite-xl",
-            "rev": "20adc0a011615c702d510444fbe070cd75a6c41e",
-            "sha256": "sha256-7R5Ty7deBoExSQJzcB/BxPTIlTkuMjJEJi8OWLz7FGc=",
+            "rev": "c86c6570a76c2907a250741248840879be99935c",
+            "sha256": "sha256-43A10QHF2Z2PhcTZCf4pp9Nkgk9c+P84AnL360fjlJY=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "20adc0a011615c702d510444fbe070cd75a6c41e"
+        "version": "c86c6570a76c2907a250741248840879be99935c"
     },
     "lua-pam-git": {
         "cargoLock": null,

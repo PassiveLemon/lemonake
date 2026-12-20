@@ -8,27 +8,27 @@
 {
   awesome-git = {
     pname = "awesome-git";
-    version = "e63e0dedf65a8db77fbc07d0ad952f770f04b719";
+    version = "c1d1f33f6472eded7afff26ee767ddd934411d1c";
     src = fetchFromGitHub {
       owner = "awesomeWM";
       repo = "awesome";
-      rev = "e63e0dedf65a8db77fbc07d0ad952f770f04b719";
+      rev = "c1d1f33f6472eded7afff26ee767ddd934411d1c";
       fetchSubmodules = false;
-      sha256 = "sha256-XpReydbrpUikA469tEKZyklI2/jTUitbeTSs+CIEdlU=";
+      sha256 = "sha256-bZlWwAeqtkM+XO1w9GQSWVILX6E2yXWiqQaMh/yZwcU=";
     };
-    date = "2026-12-06";
+    date = "2026-12-20";
   };
   lite-xl-git = {
     pname = "lite-xl-git";
-    version = "20adc0a011615c702d510444fbe070cd75a6c41e";
+    version = "c86c6570a76c2907a250741248840879be99935c";
     src = fetchFromGitHub {
       owner = "lite-xl";
       repo = "lite-xl";
-      rev = "20adc0a011615c702d510444fbe070cd75a6c41e";
+      rev = "c86c6570a76c2907a250741248840879be99935c";
       fetchSubmodules = false;
-      sha256 = "sha256-7R5Ty7deBoExSQJzcB/BxPTIlTkuMjJEJi8OWLz7FGc=";
+      sha256 = "sha256-43A10QHF2Z2PhcTZCf4pp9Nkgk9c+P84AnL360fjlJY=";
     };
-    date = "2026-12-19";
+    date = "2026-12-20";
   };
   lua-pam-git = {
     pname = "lua-pam-git";
