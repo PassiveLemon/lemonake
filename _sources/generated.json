@@ -22,7 +22,7 @@
     },
     "lite-xl-git": {
         "cargoLock": null,
-        "date": "2026-12-21",
+        "date": "2026-12-22",
         "extract": null,
         "name": "lite-xl-git",
         "passthru": null,
@@ -34,12 +34,12 @@
             "name": null,
             "owner": "lite-xl",
             "repo": "lite-xl",
-            "rev": "bbb6a86ca6c201609e715418dba47b027e1e8408",
-            "sha256": "sha256-30FsGA0d4oeyx0m1+dEVkQWG1I7Cj/HGHBIXmyzOLpw=",
+            "rev": "df8fffd9c29fbd2f5c9a0a927ec7ec64814e619b",
+            "sha256": "sha256-zHNBMKF0u4xg8T13frMPdOXZ36VI8714qAxVpeWZtt0=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "bbb6a86ca6c201609e715418dba47b027e1e8408"
+        "version": "df8fffd9c29fbd2f5c9a0a927ec7ec64814e619b"
     },
     "lua-pam-git": {
         "cargoLock": null,
@@ -127,7 +127,7 @@
     },
     "somewm-git": {
         "cargoLock": null,
-        "date": "2026-12-20",
+        "date": "2026-12-22",
         "extract": null,
         "name": "somewm-git",
         "passthru": null,
@@ -139,12 +139,12 @@
             "name": null,
             "owner": "trip-zip",
             "repo": "somewm",
-            "rev": "2d39fb460fd4936891b7dd218e0566f139b27844",
-            "sha256": "sha256-jPI8LHcJPs1b6ekRvd2j+3ufLpkpeC3Mtk5CJH8fkvo=",
+            "rev": "00775823211d69d6cb5d994b6fefb6ec746e665e",
+            "sha256": "sha256-0wq0IVT9mU7vm+Q1t0dw2K9czScIaZlLh7DJUMdCxWU=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "2d39fb460fd4936891b7dd218e0566f139b27844"
+        "version": "00775823211d69d6cb5d994b6fefb6ec746e665e"
     },
     "tilibs-git": {
         "cargoLock": null,
