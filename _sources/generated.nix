@@ -18,6 +18,17 @@
     };
     date = "2026-12-20";
   };
+  cpad = {
+    pname = "cpad";
+    version = "0.6.1";
+    src = fetchFromGitHub {
+      owner = "PassiveLemon";
+      repo = "cpad";
+      rev = "0.6.1";
+      fetchSubmodules = false;
+      sha256 = "sha256-ZoTN34pa+vAz8usVKvbBTiqWan5Qxy7gwroOozu6I8U=";
+    };
+  };
   lite-xl-git = {
     pname = "lite-xl-git";
     version = "df8fffd9c29fbd2f5c9a0a927ec7ec64814e619b";
@@ -41,17 +52,6 @@
       sha256 = "sha256-AFCAudWQa3UiNvum4Ir6SY1WhGMaBSjgKyu6jG5efAA=";
     };
     date = "2023-11-26";
-  };
-  nimpad = {
-    pname = "nimpad";
-    version = "0.5.0";
-    src = fetchFromGitHub {
-      owner = "PassiveLemon";
-      repo = "nimpad";
-      rev = "0.5.0";
-      fetchSubmodules = false;
-      sha256 = "sha256-xU/doKVtXkeEFjufUZsnO+npA9AsBdnlG34+Hg2IFc4=";
-    };
   };
   outsource = {
     pname = "outsource";

@@ -35,10 +35,10 @@ Packages (`inputs.lemonake.packages.<system>.<package>`):
 - `autoadb`
 - `awesome-git`
 - `awesome-luajit-git`
+- `cpad`
 - `lite-xl-git`
 - `lua-pam-git`
 - `lua-pam-luajit-git`
-- `nimpad`
 - `outsource`
 - `somewm` (`-git`)
 - `tilp2-git`

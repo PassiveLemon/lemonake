@@ -4,8 +4,8 @@ let
 in
 {
   flake.overlays = {
-    nimpad = final: prev: {
-      nimpad = packager "nimpad" ./package.nix prev;
+    cpad = final: prev: {
+      cpad = packager "cpad" ./package.nix prev;
     };
   };
 }

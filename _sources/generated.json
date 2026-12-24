@@ -20,6 +20,27 @@
         },
         "version": "ddd835c1934e32317448ecfd8373c78441e6900c"
     },
+    "cpad": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "cpad",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "deepClone": false,
+            "fetchSubmodules": false,
+            "leaveDotGit": false,
+            "name": null,
+            "owner": "PassiveLemon",
+            "repo": "cpad",
+            "rev": "0.6.1",
+            "sha256": "sha256-ZoTN34pa+vAz8usVKvbBTiqWan5Qxy7gwroOozu6I8U=",
+            "sparseCheckout": [],
+            "type": "github"
+        },
+        "version": "0.6.1"
+    },
     "lite-xl-git": {
         "cargoLock": null,
         "date": "2026-12-22",
@@ -61,27 +82,6 @@
             "type": "github"
         },
         "version": "373de20d6784f77d59abc1ffc1d0302f28ed46cd"
-    },
-    "nimpad": {
-        "cargoLock": null,
-        "date": null,
-        "extract": null,
-        "name": "nimpad",
-        "passthru": null,
-        "pinned": false,
-        "src": {
-            "deepClone": false,
-            "fetchSubmodules": false,
-            "leaveDotGit": false,
-            "name": null,
-            "owner": "PassiveLemon",
-            "repo": "nimpad",
-            "rev": "0.5.0",
-            "sha256": "sha256-xU/doKVtXkeEFjufUZsnO+npA9AsBdnlG34+Hg2IFc4=",
-            "sparseCheckout": [],
-            "type": "github"
-        },
-        "version": "0.5.0"
     },
     "outsource": {
         "cargoLock": null,

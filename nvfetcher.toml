@@ -10,9 +10,9 @@ fetch.github = "lite-xl/lite-xl"
 src.git = "https://github.com/RMTT/lua-pam"
 fetch.github = "RMTT/lua-pam"
 
-[nimpad]
-src.github = "PassiveLemon/nimpad"
-fetch.github = "PassiveLemon/nimpad"
+[cpad]
+src.github = "PassiveLemon/cpad"
+fetch.github = "PassiveLemon/cpad"
 
 [outsource]
 src.github = "PassiveLemon/outsource"
