@@ -8,15 +8,15 @@
 {
   awesome-git = {
     pname = "awesome-git";
-    version = "ddd835c1934e32317448ecfd8373c78441e6900c";
+    version = "ec4aac0b24c562ca456f0de30eda09ed7835424c";
     src = fetchFromGitHub {
       owner = "awesomeWM";
       repo = "awesome";
-      rev = "ddd835c1934e32317448ecfd8373c78441e6900c";
+      rev = "ec4aac0b24c562ca456f0de30eda09ed7835424c";
       fetchSubmodules = false;
-      sha256 = "sha256-GN7itboPfjSsG8LbiBCQKuczkT72tke6vM8azBBKdCE=";
+      sha256 = "sha256-XZtzixt+lMU2OOx87tGxnUUqlKac2zZGrNurPuKCJWo=";
     };
-    date = "2026-12-20";
+    date = "2026-12-24";
   };
   cpad = {
     pname = "cpad";
